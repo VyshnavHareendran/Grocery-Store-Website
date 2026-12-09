@@ -1,0 +1,31 @@
+Tailwind
+
+-It is a open-source utility-first class framework that helps us  design websites faster by using small
+ ready made css class directly to our html.
+
+Common Classes:
+
+- Colors:
+    - background color - bg-color-gradient
+        eg: bg-orange-900
+    - text color - text-color-gradient
+        - for white and black gradient is not needed.
+- margin and padding - ms,me,mt,mb,my,mx & ps,pe,pt,pb,py,px.
+    - values - 1 = 4px or 0.5rem.
+- font size - text-sm,lg,xl (check out docs).
+- text bold - font-medium,semibold,bold (checkout docs)
+- flex - flex 
+    - flex column - flex-col
+    - justify content - justify-center
+    - align items center - items-center
+    - gap - gap-1px
+- grid - grid
+    - grid-template-rows : grid-rows-number
+                            grid-rows-3
+    - grid-template-columns : grid-cols-number
+    - width 
+    - height
+    - hover : hover:bg-sky-70
+-Responsive Classes - sm,md,lg,xl
+    - responsive-class:style-classname
+    - md:grid
