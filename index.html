@@ -12,7 +12,7 @@
       href="https://png.pngtree.com/png-vector/20221028/ourmid/pngtree-trolley-icon-website-finance-supermarket-vector-png-image_39898874.png"
     />
   </head>
-  <body class="bg-[url(/Images/Bg.jpeg)] px-10 py-5 min-h-screen">
+  <body class="bg-[url(/Images/Bg.jpeg)] px-20 py-5 min-h-screen box-border">
     <!-- Navbar -->
     <nav class="flex justify-between items-center">
       <!-- logo -->
@@ -23,10 +23,10 @@
       />
       <!-- links -->
       <ul class="text-white flex gap-9">
-        <li><a href="">HOME</a></li>
-        <li><a href="">ABOUT</a></li>
-        <li><a href="">FEATURES</a></li>
-        <li><a href="">CONTACT</a></li>
+        <li class="duration-1000 hover:text-yellow-300" ><a href="">HOME</a></li>
+        <li class="duration-1000 hover:text-yellow-300"><a href="">ABOUT</a></li>
+        <li class="duration-1000 hover:text-yellow-300"><a href="">FEATURES</a></li>
+        <li class="duration-1000 hover:text-yellow-300"><a href="">CONTACT</a></li>
       </ul>
       <!-- cart logo -->
       <img class="w-6 cursor-pointer" src="./Images/cart.png" alt="cart logo" />
@@ -37,18 +37,71 @@
       <!-- contentPart -->
       <div>
         <h1 class="text-6xl font-bold mb-10">GROCERIES DELIVERY IN 15 MIN'S</h1>
-        <p class="mb-10">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Numquam obcaecati, pariatur, voluptates facere natus debitis praesentium culpa at ad incidunt, nemo qui aliquam harum. Repudiandae, quo? Quaerat incidunt ipsam aliquam!</p>
+        <p class="mb-10">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Numquam
+          obcaecati, pariatur, voluptates facere natus debitis praesentium culpa
+          at ad incidunt, nemo qui aliquam harum. Repudiandae, quo? Quaerat
+          incidunt ipsam aliquam!
+        </p>
         <div>
-          <a class="bg-yellow-600 py-2 px-5 border rounded-4xl hover:bg-transparent me-10" href = "">Order Now</a>
-          <a href = "">Download App &darr;</a>
+          <a
+            class="bg-yellow-600 py-2 px-5 border rounded-4xl border-yellow-300 duration-1000 hover:bg-transparent me-5"
+            href=""
+            >Order Now</a
+          >
+          <a href="" class="py-2 px-5 border rounded-4xl border-yellow-300 duration-1000 hover:bg-yellow-600/75">Download App &darr;</a>
         </div>
       </div>
       <!-- ImagePart -->
-      <img class="ml-40" src="./Images/image-grocery.png" alt="grocery image">
-
+      <img class="ml-30" src="./Images/image-grocery.png" alt="grocery image" />
     </section>
 
     <!-- Cards -->
+    <div class="text-white text-center text-5xl font-semibold my-20">
+      <h1 class="mb-20" >Popular Groceries</h1>
+      <div class="grid grid-cols-3 justify-center gap-20">
+        <!-- Card 1 -->
+         <div class="text-center h-100 w-80 bg-yellow-300/75 rounded-2xl p-5 duration-1000 hover:-translate-y-5">
+          <img class="h-70 w-70 mb-6 rounded-2xl" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDyz4xOQq6hKQ5jXtZ92Iha79kZIlV_RhrEK5wWJCb-A&s=10" alt="product">
+          <h3 class="text-4xl text-black">Grocery 1</h3>
+         </div>
+        <!-- Card 2 -->
+         <div class="text-center h-100 w-80 bg-yellow-300/75 rounded-2xl p-5 duration-1000 hover:-translate-y-5">
+          <img class="h-70 w-70 mb-6 rounded-2xl" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPu9G8jAdwWw_ySelDZFx3VWvi4hp9lbr4i2WHTtWCT3yN8J2Geh3XyXQ&s=10">
+          <h3 class="text-4xl text-black">Grocery 2</h3>
+         </div>
+        <!-- Card 3 -->
+         <div class="text-center h-100 w-80 bg-yellow-300/75    bg-transparent rounded-2xl p-5 duration-1000 hover:-translate-y-5">
+          <img class="h-70 w-70 mb-6 rounded-2xl" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn1WAB_gXYF-jZ4u3e4mEefT5OmiAPIzUCvtFuxQGIrQ&s=10">
+          <h3 class="text-4xl text-black">Grocery 3</h3>
+         </div>
+      </div>
+    </div>
+
     <!-- ContactUs -->
+    <section class="grid grid-cols-4 p-5 border border-t-yellow-300">
+      <div class="col-span-1 text-white">
+        <h3 class="text-2xl font-bold">Contact Us</h3>
+        <p class="text-lg my-2">grocify@gmail.com</p>
+        <p class="text-base">+91 8978473277</p>
+      </div>
+      <div class="col-span-2">
+
+      </div>
+      <div class="col-span-1 text-white">
+        <h3 class="text-2xl font-bold">Subscribe To Our Mail</h3>
+        <div class="flex gap-2 items-center ">
+          <input class="border border-yellow-300 rounded-2xl my-5 p-1" type="email" placeholder="E-mail">
+          <button class="bg-yellow-600 border border-yellow-300 rounded-2xl px-2 py-1 duration-1000 hover:bg-transparent cursor-pointer" >Subscribe</button>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p class="text-white text-xs text-center">&copy; DESIGNED BY DEC 10 VYSHNAV LUMINAR TECHNOLAB, ALL RIGHTS RESERVED</p>
+    </footer>
+
   </body>
 </html>
