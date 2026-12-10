@@ -1,4 +1,4 @@
-**OG FURNITURE'S STORE WEB**
+**GROCIFY GROCERY STORE WEB**
 
 This is a static responsive grocery store website created in DECEMBER 12 2026.
 
